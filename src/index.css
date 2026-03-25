@@ -581,6 +581,53 @@ button:focus-visible {
   /* Styles specific to the question column if needed */
 }
 
+/* ==========================================
+  AUTH PAGES & FORMS
+  ========================================== */
+
+.auth-page {
+  min-height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.auth-container {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 100%;
+}
+
+.auth-form h2 {
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #282c34;
+}
+
+.auth-links {
+  text-align: center;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e0e0e0;
+}
+
+.auth-links p {
+  margin: 0.5rem 0;
+  color: #666;
+}
+
+.form-input--success {
+  border-color: #28a745;
+}
+
+.required {
+  color: #dc3545;
+}
+
 @media (prefers-color-scheme: light) {
   :root {
     color: #213547;
